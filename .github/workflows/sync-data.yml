@@ -40,17 +40,14 @@ jobs:
           node-version: 22
           cache: pnpm
 
-      - name: 同步 adx 谱面包（夸克分享盘，可选）
-        # 需要仓库 Secret: QUARK_COOKIE（夸克网盘登录 Cookie）；未配置时自动跳过
+      - name: 同步 adx 谱面包（CNB mai-charts packs）
+        # 数据源：CNB 仓库 project-baka86/mai-charts 的 packs/ 目录（git partial
+        # clone + sparse checkout，匿名可读，无需凭据）。旧夸克分享盘路径已失效
+        # （2026-11 起下载直链 Range 请求 HTTP 412），不再作为数据源。
         continue-on-error: true
         env:
-          QUARK_COOKIE: ${{ secrets.QUARK_COOKIE }}
-        run: |
-          if [ -z "$QUARK_COOKIE" ]; then
-            echo "未配置 QUARK_COOKIE，跳过 adx 分享盘同步"
-            exit 0
-          fi
-          node scripts/sync-adx-quark.mjs
+          ADX_SOURCE: git
+        run: node scripts/sync-adx-quark.mjs
 
       - name: 同步数据（API + mai-charts）
         env:

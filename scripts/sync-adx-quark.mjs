@@ -1,22 +1,26 @@
 /**
- * 以「夸克分享盘 adx 谱面包」为谱面数据源，增量补全预览站目录。
+ * 以「adx 谱面包」为谱面数据源，增量补全预览站目录。
  *
- * 数据源：https://pan.quark.cn/s/485e4886edd4?pwd=chXQ （29 个版本包，约 17GB）
- * 解析：netdisk-fast-download（本地/远端 `NFD_BASE`）或夸克官方 API（`QUARK_COOKIE`）。
- *
- * 关键点：不下载 1GB+ 的整包，而是用 HTTP Range 远程读取 ZIP 中央目录，只取每个曲目的
- * `maidata.txt`（几十 KB），因此全部 29 个版本包跑一轮只要 1~2 分钟、几 MB 流量。
+ * 数据源（两种实现，接口一致，`--source` / `ADX_SOURCE` 选择）：
+ *  - git（默认，CI 使用）：CNB 仓库 `project-baka86/mai-charts` 的 `packs/` 目录
+ *    ——谱面数据的权威来源。partial clone + sparse checkout 只取 maidata.txt。
+ *    见 `scripts/lib/git-packs-source.mjs`。
+ *  - quark（旧路径）：夸克分享盘 https://pan.quark.cn/s/485e4886edd4?pwd=chXQ
+ *    （29 个版本包，约 17GB），用 HTTP Range 读 ZIP 中央目录只取 maidata.txt。
+ *    2026-11-03 前后夸克下载直链环节变更（Range 请求 HTTP 412），该路径已整体
+ *    失效，仅保留作手动排查用，不要再作为定时数据源。
  *
  * 产出：
  *  - `public/data/simai/{chartFileId}.txt`：新增曲目的谱面（目录已有曲目不覆盖，除非 --refresh-all）
  *  - `data/adx-share/catalog-extra.json`：目录补丁（新增版本 + 新增曲目），由
  *    `scripts/sync-preview-data.mjs` 合并进 catalog.json
  *  - `data/adx-share/report.json`：同步报告（匹配统计 / 未收录列表）
- *  - `public/data/download-packs.json`：谱面下载站使用的版本包清单
+ *  - `public/data/download-packs.json`：谱面下载站使用的版本包清单（仅 quark 模式）
+ *  - `public/data/adx-song-supplement.json`：Bot 曲库补充数据（见 lib/bot-supplement.mjs）
  *
  * 用法：
- *   NFD_BASE=http://127.0.0.1:6400 node scripts/sync-adx-quark.mjs
- *   QUARK_COOKIE='...' node scripts/sync-adx-quark.mjs --refresh-lxns
+ *   node scripts/sync-adx-quark.mjs                        # git 数据源（默认）
+ *   ADX_SOURCE=quark QUARK_COOKIE='...' node scripts/sync-adx-quark.mjs --refresh-lxns
  *   node scripts/sync-adx-quark.mjs --dry-run
  */
 import fs from 'node:fs';
@@ -25,6 +29,7 @@ import { fileURLToPath } from 'node:url';
 
 import { parseMaidataMeta, normalizeTitle } from './lib/catalog.mjs';
 import { buildBotSupplement } from './lib/bot-supplement.mjs';
+import { DEFAULT_PACKS_REPO, GitPacksSource } from './lib/git-packs-source.mjs';
 import { DEFAULT_SHARE_PWD, DEFAULT_SHARE_URL, QuarkShareSource } from './lib/quark-share.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,6 +48,9 @@ function parseArgs(argv) {
     refreshLxns: false,
     maxPacks: 0,
     catalogPath: null,
+    source: process.env.ADX_SOURCE ?? '',
+    packsRepo: process.env.ADX_PACKS_REPO ?? DEFAULT_PACKS_REPO,
+    packsRef: process.env.ADX_PACKS_REF ?? 'main',
     shareUrl: process.env.QUARK_SHARE_URL ?? DEFAULT_SHARE_URL,
     sharePwd: process.env.QUARK_SHARE_PWD ?? DEFAULT_SHARE_PWD,
     resolverBase: process.env.NFD_BASE ?? '',
@@ -55,6 +63,7 @@ function parseArgs(argv) {
     else if (arg === '--refresh-lxns') args.refreshLxns = true;
     else if (arg === '--max-packs') args.maxPacks = Number(argv[++i]) || 0;
     else if (arg === '--catalog') args.catalogPath = argv[++i];
+    else if (arg === '--source') args.source = argv[++i];
     else if (arg === '--share-url') args.shareUrl = argv[++i];
     else if (arg === '--share-pwd') args.sharePwd = argv[++i];
     else if (arg === '--resolver') args.resolverBase = argv[++i];
@@ -284,15 +293,28 @@ async function main() {
     catalogByTitle.get(key).push(song);
   }
 
-  const source = new QuarkShareSource({
-    mode: args.resolverBase ? 'resolver' : 'direct',
-    resolverBase: args.resolverBase,
-    shareUrl: args.shareUrl,
-    sharePwd: args.sharePwd,
-    cookie: args.cookie,
-    logger: log,
-  });
-  log(`分享盘：${args.shareUrl}（模式：${source.mode}）`);
+  // 数据源选择：显式 --source / ADX_SOURCE 优先；未指定时，只有带了夸克凭据
+  // （QUARK_COOKIE / NFD_BASE）才走 quark，否则走 git（CNB mai-charts packs）。
+  const useGit = args.source ? args.source === 'git' : !(args.cookie || args.resolverBase);
+  const source = useGit
+    ? new GitPacksSource({
+        repo: args.packsRepo,
+        ref: args.packsRef,
+        workDir: process.env.ADX_PACKS_DIR
+          ? path.resolve(process.env.ADX_PACKS_DIR)
+          : path.join(ROOT, '.cache/adx-packs'),
+        logger: log,
+      })
+    : new QuarkShareSource({
+        mode: args.resolverBase ? 'resolver' : 'direct',
+        resolverBase: args.resolverBase,
+        shareUrl: args.shareUrl,
+        sharePwd: args.sharePwd,
+        cookie: args.cookie,
+        logger: log,
+      });
+  const sourceLabel = useGit ? `${args.packsRepo}@${args.packsRef}` : args.shareUrl;
+  log(useGit ? `数据源：CNB git ${sourceLabel}` : `分享盘：${args.shareUrl}（模式：${source.mode}）`);
   const files = await source.listFiles();
   log(`版本包：${files.length} 个`);
 
@@ -479,6 +501,17 @@ async function main() {
     log(`  ${String(pack.num).padStart(2, '0')}. ${pack.versionTitle}：maidata ${maidataEntries.length}，新增曲目 ${addedInPack}`);
   }
 
+  // 健全性守卫：版本包能列出、但一条 maidata 都读不到（数据源整体失效，如
+  // 2026-11 起夸克直链 412）时，本轮产出必然是空数据。此时绝不能继续写出，
+  // 否则会把已发布的 catalog-extra / supplement 覆盖成空文件（事故已发生过
+  // 一次）。直接报错中止，保留旧文件，让失败在日志里可见。
+  if (packs.length > 0 && stats.entries === 0) {
+    throw new Error(
+      `adx 同步异常：${packs.length} 个版本包、${stats.errors} 个读取失败、0 条 maidata，` +
+        '中止本次同步以保护已发布数据（请检查数据源连通性）',
+    );
+  }
+
   // 写出新增曲目
   let writtenCharts = 0;
   const extraSongsList = [];
@@ -502,7 +535,9 @@ async function main() {
   const extraCatalog = { generatedAt: new Date().toISOString(), versions: extraVersionsFinal, songs: extraSongsFinal };
   if (!args.dryRun) {
     writeJson(path.join(DATA_DIR, 'catalog-extra.json'), extraCatalog);
-    // 下载站清单
+  }
+  // 下载站清单（分享盘专用：fid / 分享链接只在 quark 模式有意义）
+  if (!args.dryRun && source.mode !== 'git') {
     const downloadPacks = packs.map((pack) => ({
       num: pack.num,
       name: pack.name,
@@ -525,7 +560,7 @@ async function main() {
   const report = {
     generatedAt: new Date().toISOString(),
     durationMs: Date.now() - startedAt,
-    shareUrl: args.shareUrl,
+    shareUrl: sourceLabel,
     mode: source.mode,
     stats: {
       ...stats,
@@ -540,16 +575,26 @@ async function main() {
   };
   if (!args.dryRun) writeJson(path.join(DATA_DIR, 'report.json'), report);
 
-  // Bot 曲库补充数据（adx 谱面 → 官方 ID 映射；失败不影响主流程）
+  // Bot 曲库补充数据（adx 谱面 → 官方 ID 映射）
+  // 守卫：产出 <100 首视为异常，绝不覆盖已发布文件，并以非零退出码让失败可见
+  // （Bot 侧也有同样的 <100 首拒收守卫；这里再加一道，避免发布端先被写空）。
   if (!args.dryRun) {
     try {
       const supplement = await buildBotSupplement(supplementEntries, { cacheDir: DATA_DIR });
-      // Bot 拉取用，紧凑输出（约 1.4MB），不保留缩进
-      fs.writeFileSync(path.join(PUBLIC_DIR, 'adx-song-supplement.json'), JSON.stringify(supplement));
-      log(
-        `Bot 曲库补充数据：${supplement.stats.songs} 首（映射 ${supplement.stats.mapped}，未映射 ${supplement.stats.unmapped}）`,
-      );
+      if (supplement.stats.songs >= 100) {
+        // Bot 拉取用，紧凑输出（约 1.4MB），不保留缩进
+        fs.writeFileSync(path.join(PUBLIC_DIR, 'adx-song-supplement.json'), JSON.stringify(supplement));
+        log(
+          `Bot 曲库补充数据：${supplement.stats.songs} 首（映射 ${supplement.stats.mapped}，未映射 ${supplement.stats.unmapped}）`,
+        );
+      } else {
+        process.exitCode = 1;
+        log(
+          `Bot 曲库补充数据异常：仅 ${supplement.stats.songs} 首（<100），保留已发布文件不覆盖`,
+        );
+      }
     } catch (error) {
+      process.exitCode = 1;
       log(`Bot 曲库补充数据生成失败：${error.message}`);
     }
   }
