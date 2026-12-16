@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T15:00:32.396Z",
- "durationMs": 70210,
+ "generatedAt": "2026-12-16T09:13:30.837Z",
+ "durationMs": 9628,
  "shareUrl": "https://cnb.cool/project-baka86/mai-charts.git@main",
  "mode": "git",
  "stats": {
@@ -9,12 +9,12 @@
   "covered": 1533,
   "updated": 0,
   "utageSkipped": 53,
-  "added": 0,
-  "unmatched": 419,
+  "added": 17,
+  "unmatched": 402,
   "errors": 0,
-  "chartsWritten": 0,
-  "extraSongs": 80,
-  "newExtraSongs": 0,
+  "chartsWritten": 17,
+  "extraSongs": 97,
+  "newExtraSongs": 17,
   "newVersions": 0
  },
  "newVersions": [],
@@ -1600,18 +1600,6 @@
   {
    "pack": 26,
    "packName": "CiRCLE",
-   "folder": "Bring it on",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "CiRCLE CAMPAiGN",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
    "folder": "Customized Justice",
    "reason": "落雪曲库未找到同名曲目"
   },
@@ -1624,19 +1612,7 @@
   {
    "pack": 26,
    "packName": "CiRCLE",
-   "folder": "Dazzle Hop",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
    "folder": "Eternal Return",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "Eureka",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -1678,18 +1654,6 @@
   {
    "pack": 26,
    "packName": "CiRCLE",
-   "folder": "Magical Paradox",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "Overdose",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
    "folder": "Paranoia [ST]",
    "reason": "落雪曲库未找到同名曲目"
   },
@@ -1703,12 +1667,6 @@
    "pack": 26,
    "packName": "CiRCLE",
    "folder": "Sky Trails",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "Unwelcome School",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -1745,12 +1703,6 @@
    "pack": 26,
    "packName": "CiRCLE",
    "folder": "しゅ～しん？変身☆ハカイシンzzZ",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "どんぐりGAME",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -1798,19 +1750,7 @@
   {
    "pack": 26,
    "packName": "CiRCLE",
-   "folder": "イーヴィルガール",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
    "folder": "ウィーアーピコピコハンマーズ!!!!",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "サイエンス",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -1834,19 +1774,7 @@
   {
    "pack": 26,
    "packName": "CiRCLE",
-   "folder": "テトリス",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
    "folder": "トレジャーガーデン",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "ニルヴの心臓",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -1859,12 +1787,6 @@
    "pack": 26,
    "packName": "CiRCLE",
    "folder": "ミクマリ",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "モニタリング",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -1924,12 +1846,6 @@
   {
    "pack": 26,
    "packName": "CiRCLE",
-   "folder": "彩りキャンバス",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
    "folder": "恋の氷結おてんば湯けむりチルノ温泉",
    "reason": "落雪曲库未找到同名曲目"
   },
@@ -1943,24 +1859,6 @@
    "pack": 26,
    "packName": "CiRCLE",
    "folder": "最愛人生ランナー",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "有頂天ドリーマーズ",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "死ぬな！",
-   "reason": "落雪曲库未找到同名曲目"
-  },
-  {
-   "pack": 26,
-   "packName": "CiRCLE",
-   "folder": "殿ッ！？ご乱心！？",
    "reason": "落雪曲库未找到同名曲目"
   },
   {
@@ -2418,6 +2316,108 @@
    "packName": "MAGiCAL",
    "folder": "Ex-Otogibanashi (Anime ver.)",
    "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "Halzion",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "IMPACT",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "MissionDistortion",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "OV3RCLOCK",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "PPPP (feat. Hatsune Miku, Kasane Teto)",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "The Happycore Idol",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "XODUS",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "[HALO]",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "ごはん食べヨ",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "さっきゅんライト（2025）",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "ミルクミルクミルク",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "ワールドイズマイン CPK! Remix (Anime ver.)",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "天靈靈地靈靈",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "居並ぶ穀物と溜息まじりの運送屋 [ST] - Copy",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "愛言葉V",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "推活天使ビビアンちゃん (feat.マスタード＆ビートまりお)",
+   "reason": "落雪曲库未找到同名曲目"
+  },
+  {
+   "pack": 28,
+   "packName": "MAGiCAL",
+   "folder": "物語はここから",
+   "reason": "落雪曲库未找到同名曲目"
   }
  ],
  "extraSongIds": [
@@ -2496,10 +2496,27 @@
   1876,
   1877,
   1878,
+  1880,
+  1881,
+  1882,
+  1899,
+  1900,
+  1906,
+  1907,
+  1908,
+  1909,
+  1911,
+  1912,
+  1913,
+  1914,
+  1916,
+  1917,
+  1918,
   1919,
   1920,
   1944,
   1945,
-  1946
+  1946,
+  1951
  ]
 }

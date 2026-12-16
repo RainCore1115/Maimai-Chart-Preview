@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:00:32.394Z",
+ "generatedAt": "2026-12-16T09:13:30.836Z",
  "versions": [
   {
    "id": 23,
@@ -3804,6 +3804,830 @@
    "disabled": false
   },
   {
+   "id": 1880,
+   "title": "CiRCLE CAMPAiGN",
+   "artist": "サツキ feat.天音かなた",
+   "genre": "maimai",
+   "bpm": 182,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "4",
+      "level_value": 4,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7+",
+      "level_value": 7.8,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "11",
+      "level_value": 11,
+      "note_designer": "サファ太",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13+",
+      "level_value": 13.7,
+      "note_designer": "はっぴー",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1881,
+   "title": "Magical Paradox",
+   "artist": "Mr.Asyu",
+   "genre": "maimai",
+   "bpm": 192,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "5",
+      "level_value": 5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "8",
+      "level_value": 8.5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "11+",
+      "level_value": 11.7,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13+",
+      "level_value": 13.8,
+      "note_designer": "サファ太",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1882,
+   "title": "殿ッ！？ご乱心！？",
+   "artist": "Shu feat. 天羽しろっぷ",
+   "genre": "maimai",
+   "bpm": 200,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "6",
+      "level_value": 6,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "8",
+      "level_value": 8,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "12+",
+      "level_value": 12.7,
+      "note_designer": "はっぴー",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "14",
+      "level_value": 14.2,
+      "note_designer": "ぴちネコ",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1899,
+   "title": "イーヴィルガール",
+   "artist": "Fushi feat.吉乃",
+   "genre": "オンゲキCHUNITHM",
+   "bpm": 180,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "4",
+      "level_value": 4,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7+",
+      "level_value": 7.8,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "11",
+      "level_value": 11.2,
+      "note_designer": "ロシェ@ペンギン",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13+",
+      "level_value": 13.8,
+      "note_designer": "Luxizhel & 鳩ホルダー",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1900,
+   "title": "Dazzle hop",
+   "artist": "Sampling Masters MEGA",
+   "genre": "オンゲキCHUNITHM",
+   "bpm": 220,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "6",
+      "level_value": 6,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "9",
+      "level_value": 9,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "12+",
+      "level_value": 12.8,
+      "note_designer": "サファ太",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "14",
+      "level_value": 14.2,
+      "note_designer": "はっぴー",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1906,
+   "title": "Unwelcome School",
+   "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+   "genre": "ゲームバラエティ",
+   "bpm": 180,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "4",
+      "level_value": 4,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7",
+      "level_value": 7.2,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10+",
+      "level_value": 10.7,
+      "note_designer": "Luxizhel",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "12",
+      "level_value": 12.2,
+      "note_designer": "緑風 犬三郎",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 4,
+      "level": "14",
+      "level_value": 14.1,
+      "note_designer": "はっぴー",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1907,
+   "title": "彩りキャンバス",
+   "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+   "genre": "ゲームバラエティ",
+   "bpm": 180,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "3",
+      "level_value": 3,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "6",
+      "level_value": 6.5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10",
+      "level_value": 10.2,
+      "note_designer": "はっぴー",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13",
+      "level_value": 13,
+      "note_designer": "アマリリス",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1908,
+   "title": "死ぬな！",
+   "artist": "こっちのけんと",
+   "genre": "POPSアニメ",
+   "bpm": 220,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "3",
+      "level_value": 3,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7",
+      "level_value": 7.5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "9+",
+      "level_value": 9.8,
+      "note_designer": "Luxizhel",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13",
+      "level_value": 13.3,
+      "note_designer": "ロシェ@ペンギン",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1909,
+   "title": "どんぐりGAME",
+   "artist": "こっちのけんと",
+   "genre": "POPSアニメ",
+   "bpm": 130,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "2",
+      "level_value": 2,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "6",
+      "level_value": 6.5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10",
+      "level_value": 10.2,
+      "note_designer": "サファ太",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13+",
+      "level_value": 13.6,
+      "note_designer": "はっぴー",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1911,
+   "title": "Overdose",
+   "artist": "なとり",
+   "genre": "POPSアニメ",
+   "bpm": 118,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "1",
+      "level_value": 1,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "6",
+      "level_value": 6.5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "9+",
+      "level_value": 9.7,
+      "note_designer": "Luxizhel",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13",
+      "level_value": 13,
+      "note_designer": "じゃこレモン",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1912,
+   "title": "Bring it on",
+   "artist": "ROF-MAO",
+   "genre": "POPSアニメ",
+   "bpm": 143,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "3",
+      "level_value": 3,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "6",
+      "level_value": 6.5,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10",
+      "level_value": 10.2,
+      "note_designer": "ロシェ@ペンギン",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13",
+      "level_value": 13.4,
+      "note_designer": "Luxizhel",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1913,
+   "title": "モニタリング",
+   "artist": "DECO*27",
+   "genre": "niconicoボーカロイド",
+   "bpm": 132,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "3",
+      "level_value": 3,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "6",
+      "level_value": 6.2,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10+",
+      "level_value": 10.7,
+      "note_designer": "Jack",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "11+",
+      "level_value": 11.8,
+      "note_designer": "緑風 犬三郎",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 4,
+      "level": "13",
+      "level_value": 13.4,
+      "note_designer": "カマボコ君",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1914,
+   "title": "テトリス",
+   "artist": "柊マグネタイト",
+   "genre": "niconicoボーカロイド",
+   "bpm": 170,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "4",
+      "level_value": 4,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7",
+      "level_value": 7,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10+",
+      "level_value": 10.8,
+      "note_designer": "サファ太",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "12",
+      "level_value": 12,
+      "note_designer": "緑風 犬三郎",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 4,
+      "level": "13+",
+      "level_value": 13.7,
+      "note_designer": "Luxizhel",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1916,
+   "title": "有頂天ドリーマーズ",
+   "artist": "森羅万象",
+   "genre": "東方Project",
+   "bpm": 188,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "4",
+      "level_value": 4,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7",
+      "level_value": 7.2,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10+",
+      "level_value": 10.8,
+      "note_designer": "Luxizhel",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13",
+      "level_value": 13.1,
+      "note_designer": "Jack",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1917,
+   "title": "Eureka",
+   "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+   "genre": "ゲームバラエティ",
+   "bpm": 150,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "3",
+      "level_value": 3,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7+",
+      "level_value": 7.7,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "11+",
+      "level_value": 11.8,
+      "note_designer": "サファ太",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "14",
+      "level_value": 14.1,
+      "note_designer": "Luxizhel vs サファ太",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1918,
+   "title": "ニルヴの心臓",
+   "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+   "genre": "ゲームバラエティ",
+   "bpm": 256,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "6",
+      "level_value": 6,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "8",
+      "level_value": 8,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "12+",
+      "level_value": 12.7,
+      "note_designer": "Luxizhel",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "14",
+      "level_value": 14.3,
+      "note_designer": "サファ太",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
    "id": 1919,
    "title": "エンジェル ドリーム",
    "artist": "「太鼓の達人」より",
@@ -4043,6 +4867,56 @@
       "level": "14+",
       "level_value": 14.6,
       "note_designer": "はっぴー",
+      "version": 24
+     }
+    ],
+    "utage": []
+   },
+   "map": null,
+   "rights": null,
+   "locked": false,
+   "disabled": false
+  },
+  {
+   "id": 1951,
+   "title": "サイエンス",
+   "artist": "MIMI",
+   "genre": "niconicoボーカロイド",
+   "bpm": 188,
+   "version": 24,
+   "difficulties": {
+    "standard": [],
+    "dx": [
+     {
+      "type": "dx",
+      "difficulty": 0,
+      "level": "4",
+      "level_value": 4,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 1,
+      "level": "7+",
+      "level_value": 7.7,
+      "note_designer": "-",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 2,
+      "level": "10",
+      "level_value": 10,
+      "note_designer": "はっぴー",
+      "version": 24
+     },
+     {
+      "type": "dx",
+      "difficulty": 3,
+      "level": "13",
+      "level_value": 13,
+      "note_designer": "サファ太",
       "version": 24
      }
     ],
